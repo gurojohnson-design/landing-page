@@ -23,24 +23,27 @@
         <legend>Sign Up Today!</legend>
         <div class="formRow">
             <label for="firstName">First Name *</label>
-            <input type="text" name="firstName" id="firstName">
-
+            <input type="text" name="firstName" id="firstName" required>
+        </div>
+        <div class="formRow">
             <label for="lastName">Last Name *</label>
-            <input type="text" name="lastName" id="lastName">
+            <input type="text" name="lastName" id="lastName" required>
         </div>
         <div class="formRow">
             <label for="userEmail">Email *</label>
-            <input type="email" name="userEmail" id="userEmail">
-
+            <input type="email" name="userEmail" id="userEmail" required placeholder="coffee@example.com">
+        </div>
+        <div class="formRow">
             <label for="userPhone">Phone Number (optional)</label>
             <input type="text" name="userPhone" id="userPhone">
         </div>
         <div class="formRow">
             <label for="userPassword">Password *</label>
-            <input type="text" name="userPassword" id="userPassword">
-
+            <input type="text" name="userPassword" id="userPassword" required>
+        </div>
+        <div class="formRow">
              <label for="confirmPassword">Confirm Password *</label>
-            <input type="text" name="confirmPassword" id="confirmPassword">
+            <input type="text" name="confirmPassword" id="confirmPassword" required>
         </div>
     </form>
     <button id="formSubmit" type="submit">Create Account</button>
